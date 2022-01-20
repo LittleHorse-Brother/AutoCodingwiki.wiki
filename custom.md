@@ -1,7 +1,7 @@
 # Add metrics monitoring to your application
 
 1. Add a reference `Comm100.Metrics` in your project. Please use the latest version.
-![image.png](/.attachments/image-274bf5cf-2a69-4f32-b194-af52c25bba3a.png)
+!![阿斯顿](https://github.com/LittleHorse-Brother/AutoCodingwiki/blob/master/.attachments/3-cfde4e02-27e5-4955-8748-88a2e63401cb.png)/.attachments/image-274bf5cf-2a69-4f32-b194-af52c25bba3a.png)
 
 2. Add the required metrics and interfaces to your code
 
